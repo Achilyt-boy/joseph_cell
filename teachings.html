@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teachings · Joseph Cell</title>
+<meta name="description" content="Sermons, Bible studies, and discipleship notes from Joseph Cell.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark"><i data-lucide="flame"></i></span>
+      <span>
+        <div class="brand-name">Joseph Cell</div>
+        <div class="brand-sub">Christian Fellowship</div>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-label="Menu"><i data-lucide="menu"></i></button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="teachings.html">Teachings</a>
+      <a href="qa.html">Q&amp;A</a>
+      <a href="testimonies.html">Testimonies</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </div>
+</header>
+<section class="section">
+  <div class="container">
+    <div class="section-title">
+      <div><h2>Teachings Hub</h2><p>Sermons, studies, and sermon notes you can revisit.</p></div>
+      <input id="teachingSearch" class="input" placeholder="Search teachings…" style="max-width:280px">
+    </div>
+    <div id="teachingsList" class="grid cols-3"></div>
+  </div>
+</section>
+<footer>
+  <div class="container foot">
+    <div>
+      <div class="brand" style="color:#fff">
+        <span class="brand-mark"><i data-lucide="flame"></i></span>
+        <span><div class="brand-name" style="color:#fff">Joseph Cell</div><div class="brand-sub">Dreamers · Believers · Doers</div></span>
+      </div>
+      <p style="margin-top:.75rem;max-width:380px">A school Christian fellowship preaching the gospel, sharing testimonies, and growing together in Christ.</p>
+    </div>
+    <div>
+      <h4 style="color:#fff">Quick Links</h4>
+      <p><a href="teachings.html">Teachings</a> · <a href="qa.html">Q&amp;A</a> · <a href="testimonies.html">Testimonies</a></p>
+      <small>© 2025 Joseph Cell — “Am I not in the place of God?” Gen 50:19</small>
+    </div>
+  </div>
+</footer>
+<div id="modal" class="modal-backdrop"><div class="modal" id="modalBody"></div></div>
+<script src="assets/app.js"></script>
+<script>lucide.createIcons();</script>
+</body></html>
